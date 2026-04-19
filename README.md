@@ -45,3 +45,6 @@ Built with LangChain, Anthropic Claude, and Streamlit.
 ```bash
 pip install -r requirements.txt
 python3 -m streamlit run app.py
+
+
+export ANTHROPIC_API_KEY="your_key_here"
