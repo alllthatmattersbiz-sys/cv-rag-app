@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-anthropic
+streamlit
+pypdf
+chromadb
+tiktoken
